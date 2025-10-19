@@ -1,0 +1,5 @@
+uncompyle6>=3.9.0
+xdis>=6.1.0
+tqdm>=4.65.0
+colorama>=0.4.6
+decompyle3>=3.9.0
